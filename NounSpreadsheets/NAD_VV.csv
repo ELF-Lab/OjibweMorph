@@ -479,3 +479,7 @@ NAD,NAD_VV,dawemaaw,dawemaaw2,InclPoss,NONE,NONE,NONE,Pret,ProxSg,gidawemaanaaba
 NAD,NAD_VV,dawemaaw,dawemaaw2,InclPoss,NONE,Poss,NONE,Pret,ProxSg,gidawemaaminaaban,g<<dawemaaw2>>minaaban,JDN-2010-Nouns,,,,,,
 NAD,NAD_VV,dawemaaw,dawemaaw2,InclPoss,Dim,NONE,NONE,Pret,ProxSg,gidawemaansinaaban,g<<dawemaaw2>>nsinaaban,JDN-2010-Nouns,,,,,,
 NAD,NAD_VV,dawemaaw,dawemaaw2,InclPoss,Dim,Poss,NONE,Pret,ProxSg,gidawemaansiminaaban,g<<dawemaaw2>>nsiminaaban,JDN-2010-Nouns,,,,,,
+NAD,NAD_VV,dawemaaw,dawemaaw2,1SgPoss,NONE,NONE,NONE,NONE,Voc,nidawemaadog,n<<dawemaaw2>>dog,GUESS,,,,,,
+NAD,NAD_VV,dawemaaw,dawemaaw2,1SgPoss,Dim,NONE,NONE,NONE,Voc,nidawemaansidog,n<<dawemaaw2>>nsidog,GUESS,,,,,,
+NAD,NAD_VV,dawemaaw,dawemaaw2,1SgPoss,NONE,NONE,Pej,NONE,Voc,nidawemaawishidog,n<<dawemaaw2>>ishidog,GUESS,,,,,,
+NAD,NAD_VV,dawemaaw,dawemaaw2,1SgPoss,Dim,NONE,Pej,NONE,Voc,nidawemaanzhishidog,n<<dawemaaw2>>nzhishidog,GUESS,,,,,,

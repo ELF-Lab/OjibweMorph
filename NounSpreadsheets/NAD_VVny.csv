@@ -479,3 +479,7 @@ NAD,NAD_VVny,daangosheny,daangosheny1,InclPoss,NONE,NONE,NONE,Pret,ProxSg,gidaan
 NAD,NAD_VVny,daangosheny,daangosheny1,InclPoss,NONE,Poss,NONE,Pret,ProxSg,gidaangoshenyiminaaban,g<<daangosheny1>>iminaaban,JDN-2010-Nouns,,,,,,
 NAD,NAD_VVny,daangosheny,daangosheny1,InclPoss,Dim,NONE,NONE,Pret,ProxSg,gidaangoshenyensinaaban,g<<daangosheny1>>ensinaaban,JDN-2010-Nouns,,,,,,
 NAD,NAD_VVny,daangosheny,daangosheny1,InclPoss,Dim,Poss,NONE,Pret,ProxSg,gidaangoshenyensiminaaban,g<<daangosheny1>>ensiminaaban,JDN-2010-Nouns,,,,,,
+NAD,NAD_VVny,daangosheny,daangosheny1,1SgPoss,NONE,NONE,NONE,NONE,Voc,nindaangoshenyidog,n<<daangosheny1>>idog,GUESS,,,,,,
+NAD,NAD_VVny,daangosheny,daangosheny1,1SgPoss,Dim,NONE,NONE,NONE,Voc,nindaangoshenyensidog,n<<daangosheny1>>ensidog,GUESS,,,,,,
+NAD,NAD_VVny,daangosheny,daangosheny1,1SgPoss,NONE,NONE,Pej,NONE,Voc,nindaangoshenyishidog,n<<daangosheny1>>ishidog,GUESS,,,,,,
+NAD,NAD_VVny,daangosheny,daangosheny1,1SgPoss,Dim,NONE,Pej,NONE,Voc,nindaangoshenyenzhishidog,n<<daangosheny1>>enzhishidog,GUESS,,,,,,
