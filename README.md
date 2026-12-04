@@ -44,12 +44,12 @@ For these and the paradigm tests, the "# of Forms Without Results" counts the te
 #### OPD Verbs
 | Date Last Updated | # of Forms Tested | # of Forms Without Results | Precision | Recall |
 |---|---|---|---|---|
-| 2026-11-27 | 66809 | 156 | 67.81% | 96.96% |
+| 2026-12-04 | 66809 | 156 | 66.0% | 96.96% |
 
 #### OPD Nouns
 | Date Last Updated | # of Forms Tested | # of Forms Without Results |  Precision | Recall |
 |---|---|---|---|---|
-| 2026-11-27 | 8565 | 15 | 80.09% | 96.83% |
+| 2026-12-04 | 8565 | 15 | 80.08% | 96.83% |
 
 ### Paradigm Tests
 The inflected forms used in these tests come from the `NounSpreadsheets/` and `VerbSpreadsheets/` folders here in `OjibweMorph`. This smaller test set is used largely as a sanity check.
@@ -57,12 +57,12 @@ The inflected forms used in these tests come from the `NounSpreadsheets/` and `V
 #### Paradigm Verbs
 | Date Last Updated | # of Forms Tested | # of Forms Without Results | Precision | Recall |
 |---|---|---|---|---|
-| 2026-11-27 | 9926 | 0 | 86.24% | 100.0% |
+| 2026-12-04 | 9976 | 0 | 86.52% | 100.0% |
 
 #### Paradigm Nouns
 | Date Last Updated | # of Forms Tested | # of Forms Without Results |  Precision | Recall |
 |---|---|---|---|---|
-| 2026-11-27 | 14330 | 0 | 99.98% | 100.0% |
+| 2026-12-04 | 14358 | 0 | 99.98% | 100.0% |
 
 ### Corpus Tests
 The inflected forms used in these tests come from example sentences in [the OPD](https://ojibwe.lib.umn.edu), stored in [OjibweLexicon/OPD/example_sentences](https://github.com/ELF-Lab/OjibweLexicon/tree/main/OPD/example_sentences).
@@ -72,18 +72,18 @@ The overall results are given at the bottom of the table, but a breakdown by the
 In the table below, we are simply counting 'failures' -- forms that receive no analysis whatsover from the FST.  This is because unlike with the OPD and paradigm tests, we do not have a "gold standard" analysis to check.  The "by-token" failure covers every token (word) in the example sentences, whereas the "by-type" failures consider every *unique* token (i.e., so that each token only counts once towards the score regardless of its frequency).
 | Speaker | Region | Community |  By-Token Failure | By-Type Failure |
 |---|---|---|---|---|
-| NJ | Border Lakes | Nigigoonsiminikaaning | 0.86% (57/6649) | 0.92% (41/4444) |
+| NJ | Border Lakes | Nigigoonsiminikaaning | 0.84% (56/6649) | 0.9% (40/4444) |
 | GJ | Border Lakes | Lac La Croix | 0.0% (0/73) | 0.0% (0/73) |
-| ES | Red Lake | Obaashiing | 0.42% (40/9480) | 0.68% (34/4996) |
+| ES | Red Lake | Obaashiing | 0.4% (38/9480) | 0.64% (32/4996) |
 | RG | Red Lake | Odaawaa-Zaaga'iganiing | 0.37% (8/2181) | 0.63% (8/1280) |
 | GH | Leech Lake | Jaachaabaaning | 0.0% (0/258) | 0.0% (0/209) |
 | LW | Leech Lake | Jaachaabaaning | 0.0% (0/190) | 0.0% (0/156) |
 | LS | Mille Lacs | Aazhomog | 0.0% (0/59) | 0.0% (0/52) |
 | LSA | Mille Lacs | Lake Lena | 3.23% (1/31) | 3.45% (1/29) |
 | Unknown | N/A | N/A | 0.0% (0/5) | 0.0% (0/5) |
-| Overall | | | 0.56% (106/18926) | 0.81% (82/10096) |
+| Overall | | | 0.54% (103/18926) | 0.78% (79/10096) |
 
-Date Last Updated: 2026-11-27
+Date Last Updated: 2026-12-04
 
 ## User Instructions
 There are a few different ways to install OjibweMorph (in ascending order of effort involved):
