@@ -479,3 +479,7 @@ NAD,NAD_C,naan,naan,InclPoss,NONE,NONE,NONE,Pret,ProxSg,ginaaninaaban,g<<naan>>i
 NAD,NAD_C,naan,naan,InclPoss,Dim,NONE,NONE,Pret,ProxSg,ginaanensinaaban,g<<naan>>ensinaaban,JDN-2010-Nouns,,,,,,
 NAD,NAD_C,naan,naan,InclPoss,NONE,Poss,NONE,Pret,ProxSg,ginaaniminaaban,g<<naan>>iminaaban,JDN-2010-Nouns,,,,,,
 NAD,NAD_C,naan,naan,InclPoss,Dim,Poss,NONE,Pret,ProxSg,ginaanensiminaaban,g<<naan>>ensiminaaban,JDN-2010-Nouns,,,,,,
+NAD,NAD_C,naan,naan,1SgPoss,NONE,NONE,NONE,NONE,Voc,ninaanidog,n<<naan>>idog,GUESS,,,,,,
+NAD,NAD_C,naan,naan,1SgPoss,Dim,NONE,NONE,NONE,Voc,ninaanensidog,n<<naan>>ensidog,GUESS,,,,,,
+NAD,NAD_C,naan,naan,1SgPoss,NONE,NONE,Pej,NONE,Voc,ninaanishidog,n<<naan>>ishidog,GUESS,,,,,,
+NAD,NAD_C,naan,naan,1SgPoss,Dim,NONE,Pej,NONE,Voc,ninaanenzhishidog,n<<naan>>enzhishidog,GUESS,,,,,,

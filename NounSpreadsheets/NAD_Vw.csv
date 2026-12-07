@@ -479,3 +479,7 @@ NAD,NAD_Vw,nishi,nishiw2,InclPoss,NONE,NONE,NONE,Pret,ProxSg,ginishiinaaban,g<<n
 NAD,NAD_Vw,nishi,nishiw2,InclPoss,NONE,Poss,NONE,Pret,ProxSg,ginishiiminaaban,g<<nishiw2>>V1minaaban,JDN-2010-Nouns,,,,,,
 NAD,NAD_Vw,nishi,nishiw2,InclPoss,Dim,NONE,NONE,Pret,ProxSg,ginishiinsinaaban,g<<nishiw2>>V1nsinaaban,JDN-2010-Nouns,,,,,,
 NAD,NAD_Vw,nishi,nishiw2,InclPoss,Dim,Poss,NONE,Pret,ProxSg,ginishiinsiminaaban,g<<nishiw2>>V1nsiminaaban,JDN-2010-Nouns,,,,,,
+NAD,NAD_Vw,nishi,nishiw2,1SgPoss,NONE,NONE,NONE,NONE,Voc,ninishiwidog,n<<nishiw2>>idog,GUESS,,,,,,
+NAD,NAD_Vw,nishi,nishiw2,1SgPoss,Dim,NONE,NONE,NONE,Voc,ninishiinsidog,n<<nishiw2>>V1nsidog,GUESS,,,,,,
+NAD,NAD_Vw,nishi,nishiw2,1SgPoss,NONE,NONE,Pej,NONE,Voc,ninishiwishidog,n<<nishiw2>>ishidog,GUESS,,,,,,
+NAD,NAD_Vw,nishi,nishiw2,1SgPoss,Dim,NONE,Pej,NONE,Voc,ninishiinzhishidog,n<<nishiw2>>V1nzhishidog,GUESS,,,,,,

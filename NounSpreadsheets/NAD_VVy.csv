@@ -479,3 +479,7 @@ NAD,NAD_VVy,maamaay,maamaay1,InclPoss,NONE,NONE,NONE,Pret,ProxSg,gimaamaayinaaba
 NAD,NAD_VVy,maamaay,maamaay1,InclPoss,NONE,Poss,NONE,Pret,ProxSg,gimaamaayiminaaban,g<<maamaay1>>iminaaban,JDN-2010-Nouns,,,,,,
 NAD,NAD_VVy,maamaay,maamaay1,InclPoss,Dim,NONE,NONE,Pret,ProxSg,gimaamaayensinaaban,g<<maamaay1>>ensinaaban,JDN-2010-Nouns,,,,,,
 NAD,NAD_VVy,maamaay,maamaay1,InclPoss,Dim,Poss,NONE,Pret,ProxSg,gimaamaayensiminaaban,g<<maamaay1>>ensiminaaban,JDN-2010-Nouns,,,,,,
+NAD,NAD_VVy,maamaay,maamaay1,1SgPoss,NONE,NONE,NONE,NONE,Voc,nimaamaayidog,n<<maamaay1>>idog,GUESS,,,,,,
+NAD,NAD_VVy,maamaay,maamaay1,1SgPoss,Dim,NONE,NONE,NONE,Voc,nimaamaayensidog,n<<maamaay1>>ensidog,GUESS,,,,,,
+NAD,NAD_VVy,maamaay,maamaay1,1SgPoss,NONE,NONE,Pej,NONE,Voc,nimaamaayishidog,n<<maamaay1>>ishidog,GUESS,,,,,,
+NAD,NAD_VVy,maamaay,maamaay1,1SgPoss,Dim,NONE,Pej,NONE,Voc,nimaamaayenzhishidog,n<<maamaay1>>enzhishidog,GUESS,,,,,,

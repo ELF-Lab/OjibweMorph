@@ -479,3 +479,7 @@ NAD,NAD_irrCw,niishkw,niishkw2,InclPoss,NONE,NONE,NONE,Pret,ProxSg,giniishkonaab
 NAD,NAD_irrCw,niishkw,niishkw2,InclPoss,NONE,Poss,NONE,Pret,ProxSg,giniishkominaaban,g<<niishkw2>>ominaaban,GUESS,,,,,,
 NAD,NAD_irrCw,niishkw,niishkw2,InclPoss,Dim,NONE,NONE,Pret,ProxSg,giniishkoonsinaaban,g<<niishkw2>>oonsinaaban,GUESS,,,,,,
 NAD,NAD_irrCw,niishkw,niishkw2,InclPoss,Dim,Poss,NONE,Pret,ProxSg,giniishkoonsiminaaban,g<<niishkw2>>oonsiminaaban,GUESS,,,,,,
+NAD,NAD_irrCw,niishkw,niishkw2,1SgPoss,NONE,NONE,NONE,NONE,Voc,niniishkodog,n<<niishkw2>>odog,GUESS,,,,,,
+NAD,NAD_irrCw,niishkw,niishkw2,1SgPoss,Dim,NONE,NONE,NONE,Voc,niniishkoonsidog,n<<niishkw2>>oonsidog,GUESS,,,,,,
+NAD,NAD_irrCw,niishkw,niishkw2,1SgPoss,NONE,NONE,Pej,NONE,Voc,niniishkoshidog,n<<niishkw2>>oshidog,GUESS,,,,,,
+NAD,NAD_irrCw,niishkw,niishkw2,1SgPoss,Dim,NONE,Pej,NONE,Voc,niniishkoonzhishidog,n<<niishkw2>>oonzhishidog,GUESS,,,,,,
