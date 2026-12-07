@@ -9,7 +9,7 @@ LANGUAGE_NAME=ojibwe
 # Change the below values to point to the relevant files on your system
 OJIBWE_MORPH=.
 OJIBWE_LEXICON=../OjibweLexicon
-LEMMAS_DIR=$(OJIBWE_LEXICON)/OPD,$(OJIBWE_LEXICON)/HammerlyFieldwork # Can be a list (separated by commas) e.g., LEMMAS_DIR=~/folder1,~/folder2
+LEMMAS_DIR=$(OJIBWE_LEXICON)/OPD,$(OJIBWE_LEXICON)/HammerlyFieldwork,$(OJIBWE_LEXICON)/Oshkaabewis # Can be a list (separated by commas) e.g., LEMMAS_DIR=~/folder1,~/folder2
 LEXICAL_DATA_TO_EXCLUDE=$(OJIBWE_LEXICON)/other/lexical_data_to_exclude.csv
 OUTPUT_DIR=$(OJIBWE_MORPH)/FST
 # Do not change the below values; determined automatically

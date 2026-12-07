@@ -44,12 +44,12 @@ For these and the paradigm tests, the "# of Forms Without Results" counts the te
 #### OPD Verbs
 | Date Last Updated | # of Forms Tested | # of Forms Without Results | Precision | Recall |
 |---|---|---|---|---|
-| 2026-12-04 | 66809 | 156 | 66.0% | 96.96% |
+| 2026-12-07 | 66809 | 155 | 65.96% | 96.96% |
 
 #### OPD Nouns
 | Date Last Updated | # of Forms Tested | # of Forms Without Results |  Precision | Recall |
 |---|---|---|---|---|
-| 2026-12-04 | 8565 | 15 | 80.08% | 96.83% |
+| 2026-12-07 | 8565 | 15 | 79.99% | 96.83% |
 
 ### Paradigm Tests
 The inflected forms used in these tests come from the `NounSpreadsheets/` and `VerbSpreadsheets/` folders here in `OjibweMorph`. This smaller test set is used largely as a sanity check.
@@ -57,12 +57,12 @@ The inflected forms used in these tests come from the `NounSpreadsheets/` and `V
 #### Paradigm Verbs
 | Date Last Updated | # of Forms Tested | # of Forms Without Results | Precision | Recall |
 |---|---|---|---|---|
-| 2026-12-04 | 9976 | 0 | 86.52% | 100.0% |
+| 2026-12-07 | 9978 | 0 | 86.52% | 100.0% |
 
 #### Paradigm Nouns
 | Date Last Updated | # of Forms Tested | # of Forms Without Results |  Precision | Recall |
 |---|---|---|---|---|
-| 2026-12-04 | 14358 | 0 | 99.98% | 100.0% |
+| 2026-12-07 | 14358 | 0 | 99.98% | 100.0% |
 
 ### Corpus Tests
 The inflected forms used in these tests come from example sentences in [the OPD](https://ojibwe.lib.umn.edu), stored in [OjibweLexicon/OPD/example_sentences](https://github.com/ELF-Lab/OjibweLexicon/tree/main/OPD/example_sentences).
@@ -83,7 +83,7 @@ In the table below, we are simply counting 'failures' -- forms that receive no a
 | Unknown | N/A | N/A | 0.0% (0/5) | 0.0% (0/5) |
 | Overall | | | 0.54% (103/18926) | 0.78% (79/10096) |
 
-Date Last Updated: 2026-12-04
+Date Last Updated: 2026-12-07
 
 ## User Instructions
 There are a few different ways to install OjibweMorph (in ascending order of effort involved):
